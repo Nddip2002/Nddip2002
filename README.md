@@ -1,5 +1,5 @@
-## Hello there
-Welcome to my universe 🌐👋 
+# Hello there 👋 
+## Welcome to my universe 🌐
 <!--
 **Nddip2002/Nddip2002** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
