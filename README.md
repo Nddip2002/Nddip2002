@@ -4,7 +4,7 @@
 
 Welcome to my GitHub profile! 🌐
 
-I'm passionate about software development ,embedded systems, emerging technologies, and exploring how technology can solve real-world problems.
+I'm passionate about software development , IOT & embedded systems, emerging technologies, and exploring how technology can solve real-world problems.
 
 I enjoy learning new technologies, experimenting with different tools, and continuously improving my development skills.
 
